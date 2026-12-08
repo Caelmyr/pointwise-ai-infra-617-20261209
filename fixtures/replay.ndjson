@@ -1,0 +1,4 @@
+[{"op":"move","from":"/blue/0","path":"/blue/3"},{"op":"test","path":"/blue/3","value":10},{"op":"replace","path":"/a~01b/0","value":11}]
+[{"op":"replace","path":"/blue/0","value":99},{"op":"test","path":"/blue/1","value":999}]
+[{"op":"test","path":"/blue/0","value":20},{"op":"add","path":"/a~1b/-","value":6}]
+[{"op":"remove","path":"/blue/0"}]
